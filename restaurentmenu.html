@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EAT CLUB</title>
+<style>
+    /* Header fixed to the top of the viewport */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f8f8f8;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: #ef3413;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+        z-index: 1000;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    header h1 { margin: 0; }
+
+    /* Ensure main content is not hidden beneath the fixed header */
+    main {
+        padding: 100px 20px 20px;
+    }
+
+    /* Simple horizontal nav inside the header */
+    nav ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 8px 0 0;
+    }
+    nav ul li {
+        display: inline;
+        margin: 0 15px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* Section and list styling for menu items */
+    section {
+        margin-bottom: 40px;
+    }
+    h2 {
+        border-bottom: 2px solid #f72b07;
+        padding-bottom: 5px;
+    }
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    ul li {
+        background-color: rgb(216, 66, 66);
+        margin-bottom: 15px;
+        padding: 15px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    /* Footer appearance */
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 10px 0;
+    }
+    footer a {
+        color: #ff6347;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>EAT CLUB MENU</h1>
+        <nav>
+            <ul>
+                <li><a href="#appetizers">Appetizers</a></li>
+                <li><a href="#main">Main Courses</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="appetizers">
+            <h2>Appetizers</h2>
+            <ul>
+                <li>
+                    <strong>Caprese Skewers</strong>
+                    <p>Cherry tomatoes, fresh mozzarella balls, and basil leaves threaded onto skewers, drizzled with balsamic glaze. A refreshing, bite-sized twist on the classic Italian salad.</p>
+                    <img src="images (9).jpeg" alt="Caprese Skewers" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Mini Spinach &amp; Feta Puffs</strong>
+                    <p>Flaky puff pastry filled with a savory mix of spinach, feta cheese, and herbs. Perfect warm or at room temperature.</p>
+                    <img src="images (7).jpeg" alt="Mini Spinach & Feta Puffs" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Crispy Coconut Shrimp</strong>
+                    <p>Shrimp coated in shredded coconut and breadcrumbs, fried until golden and served with a tangy mango dipping sauce.</p>
+                    <img src="images (8).jpeg" alt="Crispy Coconut Shrimp" style="width:200px; margin-top:10px;">
+                </li>
+            </ul>
+        </section>
+
+        <section id="main">
+            <h2>Main Courses</h2>
+            <ul>
+                <li>
+                    <strong>Herb-Roasted Chicken with Root Vegetables</strong>
+                    <p>Juicy chicken thighs seasoned with rosemary, thyme, and garlic, roasted alongside carrots, potatoes, and parsnips.</p>
+                    <img src="images (6).jpeg" alt="Herb-Roasted Chicken" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Creamy Mushroom Fettuccine</strong>
+                    <p>Fettuccine tossed in a velvety sauce with sautéed mushrooms, garlic, cream, and Parmesan.</p>
+                    <img src="images (4).jpeg" alt="Creamy Mushroom Fettuccine" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Moroccan Lamb Tagine</strong>
+                    <p>Tender lamb slow-cooked with apricots, almonds, and warm spices. Served with couscous.</p>
+                    <img src="images (5).jpeg" alt="Moroccan Lamb Tagine" style="width:200px; margin-top:10px;">
+                </li>
+            </ul>
+        </section>
+
+        <section id="desserts">
+            <h2>Desserts</h2>
+            <ul>
+                <li>
+                    <strong>Classic Tiramisu</strong>
+                    <p>Layers of espresso-soaked ladyfingers and mascarpone cream, dusted with cocoa powder.</p>
+                    <img src="images.jpeg" alt="Tiramisu" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Crème Brûlée</strong>
+                    <p>Silky vanilla custard topped with a crisp, caramelized sugar crust.</p>
+                    <img src="images (1).jpeg" alt="Crème Brûlée" style="width:200px; margin-top:10px;">
+                </li>
+                <li>
+                    <strong>Strawberry Shortcake</strong>
+                    <p>Fluffy biscuits or sponge cake layered with sweetened strawberries and whipped cream.</p>
+                    <img src="images (2).jpeg" alt="Strawberry Shortcake" style="width:200px; margin-top:10px;">
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="contact.html">Contact us for reservation</a></p>
+    </footer>
+</body>
+</html>
